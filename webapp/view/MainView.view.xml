@@ -1,0 +1,33 @@
+<mvc:View xmlns:cards="sap.f.cards" controllerName="com.cssmark.com.css.controller.MainView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout">
+    <Page id="MainPage" title="{i18n>title}" class="sapUiContentPadding sapUiResponsivePadding--header sapUiResponsivePadding--subHeader sapUiResponsivePadding--content sapUiResponsivePadding--footer">
+		<headerContent>
+		</headerContent>
+		<subHeader >
+			<OverflowToolbar id="oFtbarHeader">
+                <Text id="subHeaderText" text="Redeeming Free Voucher" class="myHeader"/>
+			</OverflowToolbar>
+		</subHeader>
+		<footer>
+            <Bar id="barFt" class="myFooter">
+                <contentRight>
+                    <Button
+                    id="bTnMsg1"
+                    text="Accept"
+                    class="sapUiSmallMarginBottom myBtn"
+                    press=".onAcceptMessageBoxPress"
+                    width="280px" />  
+
+                    <Button
+                    id="bTnMsg2"
+                    text="Decline"
+                    class="sapUiSmallMarginBottom myBtn"
+                    press=".onDeclineMessageBoxPress"
+                    width="280px" />           
+                </contentRight>
+            </Bar>
+		</footer>
+	</Page>
+</mvc:View>

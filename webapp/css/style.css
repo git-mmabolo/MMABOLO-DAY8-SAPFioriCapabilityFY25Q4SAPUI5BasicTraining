@@ -1,0 +1,22 @@
+/* Enter your custom styles here */
+.myHeader{
+    color: blueviolet;
+    font-weight: bold;
+    font-size: larger;
+}
+
+.myBtn .sapMBtnInner {
+    background-color: rgb(46, 65, 82) !important;
+    color: wheat;
+}
+
+.myBtn .sapMBtnInner:hover {
+    background-color: rgb(105, 160, 209) !important;
+    color: rgb(138, 103, 38);
+}
+
+.myFooter {
+    background-color: rgb(99, 70, 35);
+}
+
+.myCustomMessageBox {background-color: blue;}
